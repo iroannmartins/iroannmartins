@@ -6,7 +6,7 @@ Foco em **Projetos, Processos, Implantação e Qualidade (QA) de ERP**.
 ---
 
 ### O que eu faço hoje
-Atuo com suporte de operações em software ERP para o varejo agropecuário (aGrow), atendendo uma carteira de cerca de 220 empresas em todo o Brasil via Zendesk. No dia a dia, combino visão de processo, análise de dados e contato direto com o time de desenvolvimento:
+Atuo com suporte de operações em software ERP para o varejo agropecuário, atendendo uma carteira de cerca de 220 empresas em todo o Brasil via Zendesk. No dia a dia, combino visão de processo, análise de dados e contato direto com o time de desenvolvimento:
 
 - **Processos fiscais e faturamento:** análise de NF-e/NFC-e, XML, rejeições da Receita, SPED Fiscal e Contribuições, e tributos (IBS/CBS, ICMS, PIS, COFINS, IPI, CFOP e CEST).
 - **Diagnóstico operacional e financeiro:** investigação de divergências por meio de relatórios e dashboards para distinguir falha de sistema de erro de operação.
